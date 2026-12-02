@@ -174,7 +174,7 @@ importers:
         version: 2.6.8
       '@masatomakino/demo-showcase':
         specifier: ^0.1.3
-        version: 0.1.3(@types/node@22.20.5)(jiti@2.6.1)
+        version: 0.1.4(@types/node@22.20.5)(jiti@2.6.1)
       '@types/three':
         specifier: ^0.187.0
         version: 0.187.0
@@ -332,8 +332,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@masatomakino/demo-showcase@0.1.3':
-    resolution: {integrity: sha512-u05U1sOzMoQ7mwxVUj3YmimkkWMzzz7ZdatSmqwq8k8PQIObPoplYsO4jojF5cNP7VvGBJZqj9/BJPtqO8HRbg==}
+  '@masatomakino/demo-showcase@0.1.4':
+    resolution: {integrity: sha512-QzDr40JZUwR5wFIuCxkIEmg/RYG+XbyaVhVC3+GcshQzY3YBOtY377xzGyMe/XdzCIIYzrKw2CUj1MxIK8u6dw==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -1723,7 +1723,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@masatomakino/demo-showcase@0.1.3(@types/node@22.20.5)(jiti@2.6.1)':
+  '@masatomakino/demo-showcase@0.1.4(@types/node@22.20.5)(jiti@2.6.1)':
     dependencies:
       commander: 15.1.0
       glob: 14.0.6
