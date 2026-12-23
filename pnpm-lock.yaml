@@ -171,7 +171,7 @@ importers:
         version: 2.6.11
       '@masatomakino/demo-showcase':
         specifier: ^0.1.3
-        version: 0.1.4(@types/node@22.20.5)(jiti@2.6.1)
+        version: 0.1.5(@types/node@22.20.5)(jiti@2.6.1)
       '@types/three':
         specifier: ^0.187.0
         version: 0.187.0
@@ -329,8 +329,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@masatomakino/demo-showcase@0.1.4':
-    resolution: {integrity: sha512-QzDr40JZUwR5wFIuCxkIEmg/RYG+XbyaVhVC3+GcshQzY3YBOtY377xzGyMe/XdzCIIYzrKw2CUj1MxIK8u6dw==}
+  '@masatomakino/demo-showcase@0.1.5':
+    resolution: {integrity: sha512-ZioHBCIzm5U8g1cZoHzbGkF3rk6ez3PWR47oC+7Cm4DkfJl3HLHxQdU+NhH8TnnhPHF/pC2Agzm6TjPAFlDk6g==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -1023,6 +1023,10 @@ packages:
     resolution: {integrity: sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==}
     engines: {node: 18 || 20 || >=22}
 
+  glob@15.0.5:
+    resolution: {integrity: sha512-mjC33OaVpvGP6fgQfG4IC/NdDnC50EgW0mTvOqMdW43l8UW7tU5iSUEhR8YgZ3z8lEiCCJKVocWcTmQgpnLIzw==}
+    engines: {node: 20 || >=22}
+
   grapheme-splitter@1.0.4:
     resolution: {integrity: sha512-bzh50DW9kTPM00T8y4o8vQg89Di9oLJVLW/KaOGIXJWP/iqCN6WKYkbNOF04vFLJhwcpYUh9ydh/+5vpOqV4YQ==}
 
@@ -1194,6 +1198,10 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
+  minimatch@11.0.13:
+    resolution: {integrity: sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==}
+    engines: {node: 20 || >=22}
+
   minimatch@11.0.8:
     resolution: {integrity: sha512-nFQuYSTVrGvysVBps5Ih+0BdnYFN/Cj3C816r6+p7yK+FHrVLGE4O4N9AFwykrlNlvM2HYt+Rad1Uiro6h88Ig==}
     engines: {node: 20 || >=22}
@@ -1254,6 +1262,10 @@ packages:
   path-scurry@3.0.0:
     resolution: {integrity: sha512-1pTbQqH1wIwMi/eleQ5leFTTCkzFsPcgXNjwOA8YGGW/W4/kHT3dssE7Z6NH+zuqNLOzOB0uaD61yl7cAcVhgg==}
     engines: {node: 18 || 20 || >=22}
+
+  path-scurry@4.1.2:
+    resolution: {integrity: sha512-oq4e9nNEdqaaFQVKfx2agcXj8kQbUq0R3dHXYuI5vOUfDKgCamsNKqvpeEaCTJa2MkYSvsfH9s2RH0CSIzoBug==}
+    engines: {node: 20 || >=22}
 
   pathe@2.0.3:
     resolution: {integrity: sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==}
@@ -1720,10 +1732,10 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@masatomakino/demo-showcase@0.1.4(@types/node@22.20.5)(jiti@2.6.1)':
+  '@masatomakino/demo-showcase@0.1.5(@types/node@22.20.5)(jiti@2.6.1)':
     dependencies:
       commander: 15.1.0
-      glob: 14.0.6
+      glob: 15.0.5
       mrmime: 2.0.1
       vite: 8.3.8(@types/node@22.20.5)(jiti@2.6.1)
       vite-plugin-full-reload: 1.2.0
@@ -2344,6 +2356,11 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 3.0.0
 
+  glob@15.0.5:
+    dependencies:
+      minimatch: 11.0.13
+      path-scurry: 4.1.2
+
   grapheme-splitter@1.0.4: {}
 
   has-flag@4.0.0: {}
@@ -2486,6 +2503,11 @@ snapshots:
     dependencies:
       brace-expansion: 5.0.13
 
+  minimatch@11.0.13:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.0
+      brace-expansion: 5.0.13
+
   minimatch@11.0.8:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
@@ -2534,6 +2556,8 @@ snapshots:
     dependencies:
       lru-cache: 11.2.6
       minipass: 7.1.3
+
+  path-scurry@4.1.2: {}
 
   pathe@2.0.3: {}
 
