@@ -27,7 +27,7 @@ jobs:
           node-version: ${{ matrix.node-version }}
           cache: "pnpm"
       - name: Setup Biome
-        uses: biomejs/setup-biome@v2.7.1
+        uses: biomejs/setup-biome@v2.8.0
       - run: pnpm install --frozen-lockfile
       - name: Run Biome
         run: pnpm exec biome ci .
